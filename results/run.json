@@ -1,0 +1,26 @@
+{
+  "input_rows": 30000,
+  "retained_rows": 30000,
+  "removed_rows": 0,
+  "train_rows": 24000,
+  "test_rows": 6000,
+  "default_rate": 0.2212,
+  "seed": 42,
+  "threshold": 0.5,
+  "metrics": {
+    "ROC_AUC": 0.7250870051318554,
+    "Recall": 0.5651846269781462,
+    "F1": 0.5040322580645161,
+    "Precision": 0.45482110369921164,
+    "Accuracy": 0.754
+  },
+  "python": "3.12.16",
+  "versions": {
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "scikit-learn": "1.8.0",
+    "xlrd": "2.0.1"
+  },
+  "scope": "Fixed baseline, one stratified split; no test-set tuning or probability calibration."
+}
